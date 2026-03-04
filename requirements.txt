@@ -1,0 +1,9 @@
+streamlit
+pandas
+yfinance
+numpy
+matplotlib
+
+Abra o terminal do PyCharm (ou CMD) na pasta do projeto e rode:
+
+streamlit run fii_dashboard.py
